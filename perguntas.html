@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1537678944584595');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1537678944584595&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tele Prémio - Perguntas</title>
+  <meta name="description" content="Responda às perguntas do Tele Prémio.">
+  <style>
+    :root {
+      --bg-start: #e8a825;
+      --bg-mid: #e8922a;
+      --bg-end: #d97726;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #777777;
+      --border: #dddddd;
+      --track: #e5e5e5;
+      --accent: #e8822a;
+      --accent-dark: #d47020;
+      --accent-soft: #fff8f2;
+      --disabled: #e8c89a;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-mid), var(--bg-end));
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-mid), var(--bg-end));
+    }
+
+    main {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border-radius: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+      padding: 28px 22px;
+    }
+
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .progress {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--track);
+      overflow: hidden;
+      margin-bottom: 28px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 25%;
+      background: linear-gradient(90deg, #e8622a, var(--accent));
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    h1 {
+      font-size: 24px;
+      line-height: 1.35;
+      margin: 0 0 24px;
+    }
+
+    .options {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .option {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+      min-height: 58px;
+    }
+
+    .option:hover {
+      border-color: #c9c9c9;
+    }
+
+    .option.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .radio {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #bbbbbb;
+      border-radius: 50%;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+    }
+
+    .option.selected .radio {
+      border-color: var(--accent);
+    }
+
+    .radio::after {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      transform: scale(0);
+      transition: transform 0.2s ease;
+    }
+
+    .option.selected .radio::after {
+      transform: scale(1);
+    }
+
+    .option-text {
+      font-size: 16px;
+      color: #333333;
+    }
+
+    button {
+      width: 100%;
+      border: 0;
+      border-radius: 16px;
+      padding: 18px 16px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #ffffff;
+      background: var(--disabled);
+      cursor: not-allowed;
+      transition: background-color 0.2s ease;
+      min-height: 56px;
+    }
+
+    button.enabled {
+      background: #e8a06a;
+      cursor: pointer;
+    }
+
+    button.enabled:hover {
+      background: var(--accent);
+    }
+
+    @media (max-width: 380px) {
+      .card {
+        border-radius: 20px;
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 22px;
+      }
+
+      .topline,
+      .option-text {
+        font-size: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <div class="topline">
+        <span id="step-label">Pergunta 1 de 4</span>
+        <span id="progress-label">25%</span>
+      </div>
+      <div class="progress" aria-hidden="true">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <h1 id="question-text">Carregando...</h1>
+      <div class="options" id="options"></div>
+      <button id="next-button" type="button">Próxima</button>
+    </section>
+  </main>
+
+  <script>
+    const questions = [
+      {
+        question: "Qual é a sua operadora de telefone?",
+        options: ["Vodacom", "Movitel", "Tmcel", "Outra"]
+      },
+      {
+        question: "Como prefere receber o seu prémio?",
+        options: ["M-Pesa", "E-Mola", "M-Kesh", "Conta bancária"]
+      },
+      {
+        question: "Com que frequência participa em promoções?",
+        options: ["Primeira vez", "Às vezes", "Frequentemente", "Sempre"]
+      },
+      {
+        question: "Como soube desta promoção?",
+        options: ["SMS", "Redes sociais", "Amigo/Familiar", "Outro"]
+      }
+    ];
+
+    const stepLabel = document.getElementById("step-label");
+    const progressLabel = document.getElementById("progress-label");
+    const progressBar = document.getElementById("progress-bar");
+    const questionText = document.getElementById("question-text");
+    const optionsEl = document.getElementById("options");
+    const nextButton = document.getElementById("next-button");
+
+    let currentIndex = 0;
+    let selectedOption = null;
+    const answers = [];
+
+    function renderQuestion() {
+      const current = questions[currentIndex];
+      const progress = Math.round(((currentIndex + 1) / questions.length) * 100);
+
+      stepLabel.textContent = "Pergunta " + (currentIndex + 1) + " de " + questions.length;
+      progressLabel.textContent = progress + "%";
+      progressBar.style.width = progress + "%";
+      questionText.textContent = current.question;
+      nextButton.textContent = currentIndex === questions.length - 1 ? "Concluir" : "Próxima";
+
+      optionsEl.innerHTML = "";
+      current.options.forEach((option) => {
+        const item = document.createElement("button");
+        item.type = "button";
+        item.className = "option";
+        item.innerHTML = '<span class="radio"></span><span class="option-text"></span>';
+        item.querySelector(".option-text").textContent = option;
+        item.addEventListener("click", () => {
+          selectedOption = option;
+          [...optionsEl.children].forEach((child) => child.classList.remove("selected"));
+          item.classList.add("selected");
+          nextButton.disabled = false;
+          nextButton.classList.add("enabled");
+        });
+        optionsEl.appendChild(item);
+      });
+
+      nextButton.disabled = true;
+      nextButton.classList.remove("enabled");
+    }
+
+    nextButton.addEventListener("click", () => {
+      if (!selectedOption) {
+        return;
+      }
+
+      answers[currentIndex] = selectedOption;
+
+      if (currentIndex < questions.length - 1) {
+        currentIndex += 1;
+        selectedOption = null;
+        renderQuestion();
+        return;
+      }
+
+      sessionStorage.setItem("telepremio_answers", JSON.stringify(answers));
+      window.location.href = "confirmacao.html";
+    });
+
+    renderQuestion();
+  </script>
+</body>
+</html>

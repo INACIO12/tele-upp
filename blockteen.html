@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tele Prémio - BLOCKTEEN</title>
+  <meta name="description" content="Ative a carteira BLOCKTEEN para concluir o levantamento.">
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1537678944584595');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1537678944584595&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <style>
+    :root {
+      --bg-start: #e8a825;
+      --bg-mid: #e8922a;
+      --bg-end: #d97726;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #666666;
+      --accent: #e8822a;
+      --accent-dark: #d47020;
+      --accent-soft: #fff5e6;
+      --border: #f0d1ab;
+      --shadow: rgba(0, 0, 0, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-mid), var(--bg-end));
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-mid), var(--bg-end));
+    }
+
+    main {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border-radius: 24px;
+      box-shadow: 0 20px 50px var(--shadow);
+      padding: 28px 22px;
+      text-align: center;
+    }
+
+    .icon {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 16px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #fff0dd;
+      font-size: 34px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 31px;
+      line-height: 1.15;
+    }
+
+    .lead,
+    .note {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .lead + .lead {
+      margin-top: 10px;
+    }
+
+    .section-title {
+      margin: 28px 0 14px;
+      font-size: 16px;
+      font-weight: 700;
+      text-align: left;
+    }
+
+    .features {
+      display: grid;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .feature {
+      border: 1px solid var(--border);
+      background: var(--accent-soft);
+      border-radius: 18px;
+      padding: 16px;
+      text-align: left;
+    }
+
+    .feature strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 16px;
+    }
+
+    .feature span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .countdown-wrap {
+      margin-bottom: 18px;
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .time-box {
+      background: #fff7eb;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 8px;
+    }
+
+    .time-box strong {
+      display: block;
+      font-size: 28px;
+      line-height: 1;
+      color: var(--accent-dark);
+      margin-bottom: 6px;
+    }
+
+    .time-box span {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .price-box {
+      margin: 22px 0;
+      padding: 18px;
+      border-radius: 18px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+    }
+
+    .price-label {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .price {
+      font-size: 34px;
+      font-weight: 700;
+      color: var(--accent-dark);
+    }
+
+    .price-desc {
+      margin-top: 8px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .cta {
+      display: block;
+      width: 100%;
+      border: 0;
+      border-radius: 18px;
+      padding: 18px;
+      font-size: 18px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #ffffff;
+      background: var(--accent);
+      transition: background-color 0.2s ease;
+      min-height: 56px;
+    }
+
+    .cta:hover {
+      background: var(--accent-dark);
+    }
+
+    @media (max-width: 380px) {
+      .card {
+        border-radius: 20px;
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+
+      .countdown {
+        gap: 8px;
+      }
+
+      .time-box strong {
+        font-size: 24px;
+      }
+
+      .time-box span {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <div class="icon">🔒</div>
+      <h1>Levantamento não autorizado</h1>
+      <p class="lead">Não foi possível completar o levantamento porque a sua conta ainda não adquiriu a carteira BLOCKTEEN.</p>
+      <p class="lead">A carteira BLOCKTEEN é necessária para receber pagamentos do Tele Prémio.</p>
+
+      <div class="section-title">Destaques da carteira BLOCKTEEN:</div>
+      <div class="features">
+        <div class="feature">
+          <strong>Levantamentos diretos</strong>
+          <span>No Emola ou M-Pesa</span>
+        </div>
+        <div class="feature">
+          <strong>Levantamentos instantâneos</strong>
+          <span>Receba em segundos</span>
+        </div>
+        <div class="feature">
+          <strong>Segurança máxima</strong>
+          <span>Receba suas recompensas com segurança</span>
+        </div>
+      </div>
+
+      <div class="countdown-wrap">
+        <div class="section-title">Tempo restante para ativar</div>
+        <div class="countdown">
+          <div class="time-box">
+            <strong id="days">20</strong>
+            <span>Dias</span>
+          </div>
+          <div class="time-box">
+            <strong id="hours">22</strong>
+            <span>Horas</span>
+          </div>
+          <div class="time-box">
+            <strong id="minutes">44</strong>
+            <span>Min</span>
+          </div>
+          <div class="time-box">
+            <strong id="seconds">20</strong>
+            <span>Seg</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="note">Ative a BLOCKTEEN antes de expirar o tempo, caso contrário o seu saque será inválido.</p>
+
+      <div class="price-box">
+        <span class="price-label">Preço: 519 MT</span>
+        <div class="price">519 MT</div>
+        <div class="price-desc">Pagamento único para acesso vitalício</div>
+      </div>
+
+      <a class="cta" href="http://pay.payflax.site/checkout/9b9083fe-4d06-4728-a8be-651686ed8b21">Adquirir BLOCKTEEN</a>
+    </section>
+  </main>
+
+  <script>
+    const countdownKey = "telepremio_blockteen_deadline";
+    const defaultDurationMs = (((20 * 24) + 22) * 60 * 60 + (44 * 60) + 20) * 1000;
+
+    let deadline = Number(sessionStorage.getItem(countdownKey));
+    if (!deadline || deadline < Date.now()) {
+      deadline = Date.now() + defaultDurationMs;
+      sessionStorage.setItem(countdownKey, String(deadline));
+    }
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+
+    function pad(value) {
+      return String(value).padStart(2, "0");
+    }
+
+    function renderCountdown() {
+      const remaining = Math.max(0, deadline - Date.now());
+      const totalSeconds = Math.floor(remaining / 1000);
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+
+      daysEl.textContent = pad(days);
+      hoursEl.textContent = pad(hours);
+      minutesEl.textContent = pad(minutes);
+      secondsEl.textContent = pad(seconds);
+    }
+
+    renderCountdown();
+    setInterval(renderCountdown, 1000);
+  </script>
+</body>
+</html>

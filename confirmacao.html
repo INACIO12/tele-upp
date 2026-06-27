@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <!-- Meta Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1537678944584595');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1537678944584595&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tele Prémio - Confirmação</title>
+  <meta name="description" content="Confirmação de levantamento do Tele Prémio.">
+  <style>
+    :root {
+      --bg-start: #e8a825;
+      --bg-mid: #e8922a;
+      --bg-end: #d97726;
+      --card: #ffffff;
+      --text: #1a1a1a;
+      --muted: #666666;
+      --border: #dddddd;
+      --accent: #e8822a;
+      --accent-dark: #d47020;
+      --accent-soft: #fff8f2;
+      --shadow: rgba(0, 0, 0, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-mid), var(--bg-end));
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: linear-gradient(135deg, var(--bg-start), var(--bg-mid), var(--bg-end));
+    }
+
+    main {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+    }
+
+    .card {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      border-radius: 24px;
+      box-shadow: 0 20px 50px var(--shadow);
+      padding: 28px 22px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      text-align: center;
+    }
+
+    .intro {
+      margin: 0 0 24px;
+      color: var(--muted);
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .field {
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    input {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      font-size: 16px;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      min-height: 56px;
+    }
+
+    input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(232, 130, 42, 0.12);
+    }
+
+    .wallets {
+      display: grid;
+      gap: 12px;
+      margin-top: 8px;
+      margin-bottom: 24px;
+    }
+
+    .wallet {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 16px;
+      cursor: pointer;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+      min-height: 58px;
+    }
+
+    .wallet.selected {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .radio {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #bbbbbb;
+      border-radius: 50%;
+      flex: 0 0 auto;
+      display: grid;
+      place-items: center;
+    }
+
+    .wallet.selected .radio {
+      border-color: var(--accent);
+    }
+
+    .radio::after {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      transform: scale(0);
+      transition: transform 0.2s ease;
+    }
+
+    .wallet.selected .radio::after {
+      transform: scale(1);
+    }
+
+    .submit {
+      width: 100%;
+      border: 0;
+      border-radius: 16px;
+      padding: 18px 16px;
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+      background: var(--accent);
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      min-height: 56px;
+    }
+
+    .submit:hover {
+      background: var(--accent-dark);
+    }
+
+    @media (max-width: 380px) {
+      .card {
+        border-radius: 20px;
+        padding: 24px 18px;
+      }
+
+      h1 {
+        font-size: 27px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="card">
+      <h1>Confirmação</h1>
+      <p class="intro">Antes de enviarmos o valor, precisamos de alguns dados:</p>
+
+      <form id="confirm-form">
+        <div class="field">
+          <label for="full-name">Seu nome completo:</label>
+          <input id="full-name" name="full_name" type="text" placeholder="Digite seu nome completo" required>
+        </div>
+
+        <div class="field">
+          <label for="phone">Seu número de telefone:</label>
+          <input id="phone" name="phone" type="tel" placeholder="+258 XX XXX XXXX" required>
+        </div>
+
+        <div class="field">
+          <label>Escolha a carteira para receber:</label>
+          <div class="wallets" id="wallets">
+            <button class="wallet" type="button" data-wallet="M-Pesa">
+              <span class="radio"></span>
+              <span>M-Pesa</span>
+            </button>
+            <button class="wallet" type="button" data-wallet="Emola">
+              <span class="radio"></span>
+              <span>Emola</span>
+            </button>
+          </div>
+        </div>
+
+        <button class="submit" type="submit">Levantar</button>
+      </form>
+
+    </section>
+  </main>
+
+  <script>
+    const form = document.getElementById("confirm-form");
+    const wallets = document.querySelectorAll(".wallet");
+    let selectedWallet = "";
+
+    wallets.forEach((wallet) => {
+      wallet.addEventListener("click", () => {
+        wallets.forEach((item) => item.classList.remove("selected"));
+        wallet.classList.add("selected");
+        selectedWallet = wallet.dataset.wallet;
+      });
+    });
+
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const name = document.getElementById("full-name").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+
+      if (!name || !phone || !selectedWallet) {
+        alert("Preencha o nome, telefone e escolha a carteira.");
+        return;
+      }
+
+      const payload = {
+        fullName: name,
+        phone: phone,
+        wallet: selectedWallet,
+        answers: JSON.parse(sessionStorage.getItem("telepremio_answers") || "[]")
+      };
+
+      sessionStorage.setItem("telepremio_confirmation", JSON.stringify(payload));
+      window.location.href = "./blockteen.html";
+    });
+  </script>
+</body>
+</html>
